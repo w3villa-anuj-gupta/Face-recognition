@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Face Enrollment</title>
+</head>
+<body>
+    <h2>Face Enrollment</h2>
+    <img src="{{ url_for('video_feed') }}" width="640" height="480">
+    <form method="POST" action="/enroll">
+        <input type="text" name="name" placeholder="Enter Name" required>
+        <button type="submit">Enroll Face</button>
+    </form>
+</body>
+</html>
